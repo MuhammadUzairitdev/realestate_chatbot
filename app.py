@@ -306,16 +306,16 @@ def render_sidebar():
         st.divider()
 
         # ── API Key ──
-        st.markdown("### ⚙️ Settings")
-        api_input = st.text_input(
-            "Mistral API Key",
-            value=st.session_state.api_key,
-            type="password",
-            placeholder="Enter your Mistral API key…",
-            help="Get your key at https://console.mistral.ai/",
-        )
-        if api_input:
-            st.session_state.api_key = api_input
+        # st.markdown("### ⚙️ Settings")
+        # api_input = st.text_input(
+        #     "Mistral API Key",
+        #     value=st.session_state.api_key,
+        #     type="password",
+        #     placeholder="Enter your Mistral API key…",
+        #     help="Get your key at https://console.mistral.ai/",
+        # )
+        # if api_input:
+        #     st.session_state.api_key = api_input
 
         # ── Clear chat ──
         if st.button("🗑️  Clear Chat", use_container_width=True):
